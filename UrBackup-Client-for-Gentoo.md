@@ -8,5 +8,3 @@
 - Logrotate config borrowed from server version
 - Provided Gentoo-fied init script for OpenRC
 - Honoured configure options for gcc-fortify and headless in USE flags
-
-Built and tested urbackupclientbackend, urbackupclientctl and urbackupclientgui OK.
